@@ -5,16 +5,21 @@ const taskList = document.querySelector('#task-list');
 const totalCount = document.querySelector('#total-count');
 const completedCount = document.querySelector('#completed-count');
 const pendingCount = document.querySelector('#pending-count');
+const progressBar = document.querySelector('#progress-bar');
+const progressText = document.querySelector('#progress-text');
 
 function updateProgress() {
   const tasks = taskList.querySelectorAll('.task-item');
   const completed = taskList.querySelectorAll('.task-item.completed').length;
   const total = tasks.length;
   const pending = total - completed;
+  const percentage = total === 0 ? 0 : Math.round((completed / total) * 100);
 
   totalCount.textContent = total;
   completedCount.textContent = completed;
   pendingCount.textContent = pending;
+  progressBar.value = percentage;
+  progressText.textContent = `${percentage} % completado`;
 }
 
 form.addEventListener('submit', (event) => {
