@@ -28,3 +28,4 @@ input {
 }
 button { padding: 10px 15px; border: 0; border-radius: 6px; background: #315fce; color: #fff; font: inherit; cursor: pointer; }
 button:hover:not(:disabled) { background: #244ba9; }
+.error { min-height: 1.5em; margin: 4px 0 0; color: #b42318; }
