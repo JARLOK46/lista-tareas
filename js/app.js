@@ -21,8 +21,12 @@ form.addEventListener('submit', (event) => {
   completeButton.type = 'button';
   completeButton.classList.add('complete-button');
   completeButton.textContent = 'Completar';
+  const deleteButton = document.createElement('button');
+  deleteButton.type = 'button';
+  deleteButton.classList.add('delete-button');
+  deleteButton.textContent = 'Eliminar';
 
-  item.append(text, completeButton);
+  item.append(text, completeButton, deleteButton);
   taskList.append(item);
   input.value = '';
   errorMessage.textContent = '';
@@ -36,6 +40,8 @@ taskList.addEventListener('click', (event) => {
     if (item.classList.contains('completed')) return;
     item.classList.add('completed');
     button.disabled = true;
+  } else if (button.classList.contains('delete-button')) {
+    item.remove();
   } else {
     return;
   }

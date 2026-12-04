@@ -35,3 +35,4 @@ button:disabled { cursor: not-allowed; opacity: .6; }
 .task-text { flex: 1; min-width: 0; }
 .task-item.completed { background: #e7f5ed; border-color: #b9dfc8; }
 .task-item.completed .task-text { text-decoration: line-through; color: #53685b; }
+.task-item .delete-button { background: #b93838; }
