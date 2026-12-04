@@ -28,7 +28,10 @@ input {
 }
 button { padding: 10px 15px; border: 0; border-radius: 6px; background: #315fce; color: #fff; font: inherit; cursor: pointer; }
 button:hover:not(:disabled) { background: #244ba9; }
+button:disabled { cursor: not-allowed; opacity: .6; }
 .error { min-height: 1.5em; margin: 4px 0 0; color: #b42318; }
 #task-list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
 .task-item { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid #e0e6ee; border-radius: 8px; overflow-wrap: anywhere; }
 .task-text { flex: 1; min-width: 0; }
+.task-item.completed { background: #e7f5ed; border-color: #b9dfc8; }
+.task-item.completed .task-text { text-decoration: line-through; color: #53685b; }
