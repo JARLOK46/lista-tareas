@@ -41,3 +41,7 @@ progress { display: block; width: 100%; height: 14px; accent-color: #23835b; }
 .task-item.completed { background: #e7f5ed; border-color: #b9dfc8; }
 .task-item.completed .task-text { text-decoration: line-through; color: #53685b; }
 .task-item .delete-button { background: #b93838; }
+@media (max-width: 480px) {
+  body { padding: 16px 12px; }
+  .task-app { padding: 20px 16px; }
+}
