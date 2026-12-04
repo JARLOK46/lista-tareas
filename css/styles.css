@@ -34,6 +34,8 @@ button:disabled { cursor: not-allowed; opacity: .6; }
 progress { display: block; width: 100%; height: 14px; accent-color: #23835b; }
 #progress-text { margin: 4px 0 18px; text-align: center; color: #42536a; }
 #task-list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.empty-state { margin: 0 0 10px; color: #53647a; text-align: center; }
+.empty-state[hidden] { display: none; }
 .task-item { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid #e0e6ee; border-radius: 8px; overflow-wrap: anywhere; }
 .task-text { flex: 1; min-width: 0; }
 .task-item.completed { background: #e7f5ed; border-color: #b9dfc8; }

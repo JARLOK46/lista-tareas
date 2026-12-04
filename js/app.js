@@ -2,6 +2,7 @@ const form = document.querySelector('#task-form');
 const input = document.querySelector('#task-input');
 const errorMessage = document.querySelector('#form-error');
 const taskList = document.querySelector('#task-list');
+const emptyState = document.querySelector('#empty-state');
 const totalCount = document.querySelector('#total-count');
 const completedCount = document.querySelector('#completed-count');
 const pendingCount = document.querySelector('#pending-count');
@@ -13,6 +14,7 @@ function updateProgress() {
   const completed = taskList.querySelectorAll('.task-item.completed').length;
   const total = tasks.length;
   const pending = total - completed;
+  emptyState.hidden = total !== 0;
   const percentage = total === 0 ? 0 : Math.round((completed / total) * 100);
 
   totalCount.textContent = total;
