@@ -13,7 +13,12 @@ form.addEventListener('submit', (event) => {
   }
 
   const item = document.createElement('li');
-  item.textContent = taskText;
+  item.classList.add('task-item');
+  const text = document.createElement('span');
+  text.classList.add('task-text');
+  text.textContent = taskText;
+
+  item.append(text);
   taskList.append(item);
   input.value = '';
   errorMessage.textContent = '';
