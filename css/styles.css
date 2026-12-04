@@ -16,3 +16,15 @@ body {
   box-shadow: 0 8px 28px rgb(28 45 70 / 10%);
 }
 h1 { margin: 0 0 20px; text-align: center; font-size: 1.7rem; }
+label { display: block; margin-bottom: 6px; font-weight: 600; }
+.entry-row { display: flex; gap: 10px; }
+input {
+  min-width: 0;
+  flex: 1;
+  padding: 11px 12px;
+  border: 1px solid #c9d2df;
+  border-radius: 6px;
+  font: inherit;
+}
+button { padding: 10px 15px; border: 0; border-radius: 6px; background: #315fce; color: #fff; font: inherit; cursor: pointer; }
+button:hover:not(:disabled) { background: #244ba9; }

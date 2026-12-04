@@ -5,10 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lista de tareas con progreso</title>
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
 </head>
 <body>
   <main class="task-app">
     <h1>Lista de tareas</h1>
+    <form id="task-form" novalidate>
+      <label for="task-input">Nueva tarea</label>
+      <div class="entry-row">
+        <input id="task-input" type="text" placeholder="Escribe una tarea..." autocomplete="off">
+        <button type="submit">Agregar</button>
+      </div>
+    </form>
+    <ul id="task-list" aria-label="Lista de tareas"></ul>
   </main>
 </body>
 </html>
