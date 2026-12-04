@@ -2,6 +2,20 @@ const form = document.querySelector('#task-form');
 const input = document.querySelector('#task-input');
 const errorMessage = document.querySelector('#form-error');
 const taskList = document.querySelector('#task-list');
+const totalCount = document.querySelector('#total-count');
+const completedCount = document.querySelector('#completed-count');
+const pendingCount = document.querySelector('#pending-count');
+
+function updateProgress() {
+  const tasks = taskList.querySelectorAll('.task-item');
+  const completed = taskList.querySelectorAll('.task-item.completed').length;
+  const total = tasks.length;
+  const pending = total - completed;
+
+  totalCount.textContent = total;
+  completedCount.textContent = completed;
+  pendingCount.textContent = pending;
+}
 
 form.addEventListener('submit', (event) => {
   event.preventDefault();
@@ -30,6 +44,7 @@ form.addEventListener('submit', (event) => {
   taskList.append(item);
   input.value = '';
   errorMessage.textContent = '';
+  updateProgress();
 });
 
 taskList.addEventListener('click', (event) => {
@@ -45,4 +60,7 @@ taskList.addEventListener('click', (event) => {
   } else {
     return;
   }
+  updateProgress();
 });
+
+updateProgress();
